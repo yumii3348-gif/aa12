@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+</head>
+<body>
+    <h4> VOICES FOR CHANGE </h4>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+    <form id="myForm" onsubmit="return validateForm()">
+        
+        <h3>Personal Information</h3>
+        <label>Full Name:</label>
+        <input type="text" id="name" onblur="validateForm()">
+        <span id="fullName"></span>
+        
+        <label>Birthdate:</label>
+        <input type="date" id="dob">
+        <span id="dateForm"></span>
+        
+        <label>Sex:</label>
+        <input type="radio" name="sex" value="male"> Male
+        <input type="radio" name="sex" value="female"> Female
+        <span id="sexGF"></span>
+        
+        <label>Email:</label>
+        <input type="email" id="email">
+        <span id="emaIl"></span>
+        
+        <h3>Account Details</h3>
+        <label>Username:</label>
+        <input type="text" id="username">
+        <span id="userName"></span>
+        
+        <label>Password:</label>
+        <input type="password" id="password">
+        <span id="passWord"></span>
+        
+        <label>Confirm Password:</label>
+        <input type="password" id="confirmPassword">
+        <span id="confirMation"></span>
+        
+        <h3>Topic Questions</h3>
+        <label>Which issue related to poverty concerns you the most?</label>
+        <select id="povertyIssue">
+            <option value="">Choose</option>
+            <option value="hunger">Hunger</option>
+            <option value="education">Lack of Education</option>
+            <option value="housing">Homelessness</option>
+            <option value="unemployment">Unemployment</option>
+        </select>
+        <span id="issues"></span>
+        
+        <label>What actions would you support? (Select at least one)</label><br>
+        <input type="checkbox" name="actions" value="donate"> Donating money
+        <input type="checkbox" name="actions" value="volunteer"> Volunteering
+        <input type="checkbox" name="actions" value="awareness"> Spreading awareness
+        <input type="checkbox" name="actions" value="policy"> Supporting policies
+        <span id="actions"></span><br><br>
+        
+        <label>How many times do you help rural areas?</label>
+        <select id="helpingTimes">
+            <option value="">Choose</option>
+            <option value="always">Always</option>
+            <option value="sometimes">Sometimes</option>
+            <option value="rarely">Rarely</option>
+        </select> <br><br>
+        
+        <button type="submit">Join our Advocacy!</button>
+        <span id="submitButton"></span>
+        <a href="index.html">Homepage</a>
+
+</form>
+</body>
+</html>
